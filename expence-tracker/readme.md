@@ -17,7 +17,7 @@ It allows you to add, delete, and persist expenses with localStorage.
 
 ## Live Demo
 
-[View Live Expense Tracker](YOUR_GITHUB_PAGES_LINK)
+[View Live Expense Tracker]( https://umaarzaman.github.io/expense-tracker/)
 
 ## Technologies Used
 
